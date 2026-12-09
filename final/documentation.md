@@ -7,7 +7,7 @@
 - Yukuan --
 - Tianchen --
 - Ran --
-- Amanda --
+- Amanda --[you just land on my planet](https://docs.google.com/presentation/d/1Lt18N4HNZg5Ymu8aciJygFLoSa6bRKv_mfx8cH-ICwc/edit?slide=id.p1#slide=id.p1&source=copy_link)
 - Sol --
 - Bairui --
 - BREAK
